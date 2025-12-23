@@ -1,8 +1,5 @@
-def greet(name):
-    return f"Hello {name}"
-
 def main():
-    print(greet("Balaji"))
+    print("Hello world")
 
 if __name__ == "__main__":
     main()
